@@ -1,5 +1,5 @@
 # Get Real Studios
-Welcome to the softeng306-p2g8 wiki!
+Welcome to the Little-Coders wiki!
 
 [[https://github.com/liamtbrand/softeng306-p2g8/wiki/MAIN_MENU.jpg]]
 _(Screenshot of the Main Menu of the game.)_
@@ -24,17 +24,17 @@ Tasks and issue tracking is done through ZenHub. The list of issues can be found
 
 \*also committed as Jessica Alcantara (not logged into GitHub)
 
-[[https://github.com/liamtbrand/softeng306-p2g8/wiki/LEVEL_1.jpg]]
+[[https://github.com/cyrus-raitava/little-coders/wiki/LEVEL_1.jpg]]
 _(Interactions with the First Level.)_
 
 ***
 
-[[https://github.com/liamtbrand/softeng306-p2g8/wiki/LEVEL_2.PNG]]
+[[https://github.com/cyrus-raitava/little-coders/wiki/LEVEL_2.PNG]]
 _(Interactions with the Second Level.)_
 
 ***
 
-[[https://github.com/liamtbrand/softeng306-p2g8/wiki/LEVEL_3.PNG]]
+[[https://github.com/cyrus-raitava/little-coders/wiki/LEVEL_3.PNG]]
 _(Interactions with the Third Level.)_
 
 ***

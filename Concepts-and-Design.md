@@ -1,0 +1,26 @@
+# Little Coders
+
+## Story Line
+As the owner of a software startup, your goal is to hire staff, manage your company, and appease investors and customers as you work towards expanding your company. The overall goal is to increase the value of your company towards the end of the game, where your startup is bought out by a larger company (subject to change - other endings may be added). The game begins in a small garage with space for about 4 employees - as the game progresses, you’re able to upgrade your space to increasingly large offices. Throughout the game, your task is to receive/select new projects from customers, manage your employees into teams to work on said projects, and manage interactions with investors, mentors and your staff. The quality of the product delivered depends on the skill/performance of your team working on it (which can be affected by a variety of factors), and your pay is dependant on the quality of the product delivered to the customer. The money earned by your company can then be spent on various upgrades and hiring new staff members.
+
+As you hire new staff, build teams, interact with investors, customers, and staff, you should always keep encouraging diversity and reducing discrimination on your mind. Your hiring decisions, assignment of employees into teams and the general culture of your company will affect your performance on projects, employee and investor satisfaction, and may even cause employees to leave if they don’t feel welcomed or included.
+
+## Central Character
+The central character of this game is the player themself acting as the owner of a software startup. Rather than having the player be a visible entity in the game, the gameplay takes place through their eyes. Having this first-person perspective lends itself well to promoting the serious game concept because the player has to think for themselves; their in-game choices will directly impact how the game progresses.
+
+## Game World
+The game will take place in an office setting, with the background often changing as the player’s company becomes more successful and can afford to upgrade the office. The office will be presented in 2.5D, with other elements in 2D.
+
+The player won’t always be required to deal with in-game events. In these “idle” moments, the player is presented with a view of the office and can see teams working on the projects that they were assigned to. To keep the game interesting during these periods, the player will be able to interact with each team and to view progress on their respective projects. 
+
+The player will periodically receive notifications of events that they must deal with. Some examples of these events are hiring a new employee, dealing with financial issues, or constructing a job description. A dedicated interaction menu will appear on screen in these situations which will vary slightly according to the nature of what needs to be dealt with by the player, but in general there will be a series of items for the player to choose from and interaction will take place with simple swiping and/or tapping on the in-game elements. 
+
+## Scoring Mechanism
+
+For the duration of the game, the scoring element of the game is planned to be hidden, while the player is able to track their progress and performance through alternative measures. It is expected that during the duration of the game, the player will be conscious of their cash-flow, project performance, worker satisfaction (which can be tied to diversity) etc. At the end of the game’s story, it is expected that the company will be bought out by a larger companycompany like Google and come to some sort of final monetary valuation. This is intended to be the game’s final scoring mechanism, and is influenced by a number of factors relating to the player’s performance. Some factors that could influence final valuation are project performance, goodwill (which can be tied to diversity), worker satisfaction, worker skill, and company assets/upgrades.
+
+## Level Generation Plan
+The game is intended to have no predefined levels in the traditional sense, however progression is built into the game in several ways. Firstly, projects will be offered to the player to take on, and while the player has freedom to select between them,  in general they increase in scope, difficulty, and rewards. Secondly, upgrades will be available to the player which affect the viewable office environment, and improve the company. For example, new computers could be bought (as office upgrades) to increase productivity and worker capacity, or a new office space could be rented for extra space.
+
+## Random Elements
+Random elements will be worked into the game in a number of ways. Firstly while the job applicants you may hire from will be manually generated, the pool available to hire will be random. Similarly the pool of projects the player may select from can be randomly generated (although the projects themselves are premade). This ensures no two playthroughs are the same and varies the optimal gameplay strategies. Secondly, certain events will happen stochastically throughout the game which the player must deal with. The timing of these events will be random, and could involve events such as bugs appearing in projects, or dissatisfied workers leaving the company. 
